@@ -1,1 +1,36 @@
+Section 4: Threat Vectors
 
+The means by which an attacker delivers a malicious payload, gains unauthorised access, or carries out an unwanted action. Is like the road that the attacker is going to take to get from where they are to where we are. Common vectors include email, USB thumb stick, QR code, and Bluetooth.
+
+* Message-based Vectors *
+Message-based vectors is by far the most common entry point used to gain access to organisation. As most organisation uses emails and messages to communicate. The attackers use phishing method to deliver attacks as it has highest chance for people to click on it or download its content. 
+
+Five main types of message-based vectors:
+* Email
+- Email is the original phishing channel. Attacker can send emails that looks like it's coming from your bank, your CEO, your IT help desk, or impersonate someone you might know to attach weaponised content so the reciver would like to click on it.
+
+* Short Message Service (SMS)
+- SMS-based phishing is called smishing and has been exploded in popularity in recent years. Often warns receivers for urgent actions with links directed to fake website to harvest their cridential.
+
+*Rich Communication Services (RCS)
+- The mordern successor to SMS that has been used by Android devices for years, it supports rich content like images, read receipts, branded sendeor logos, and inline buttons
+
+*Instant Messaging
+- Instant Messaging includes consumer apps like WhatsApp, Telegram, Signal and Discord. Attackers love these platforms as they bypass corporate email secuirty entirely.
+
+*Collaboration Tools
+- Includes Microsoft Teams, Slack, Zoom, and Google Chat. Attacker send phishing lures, malicious links, files, or social-engineering instructions through chat on collaboration apps.
+
+How to defend against Message-Based Vectors:
+* Emails
+- SPF, DKIM and DMARC for sending authentication, Secure email gateway, and Sandboxing of attachments
+
+* SMS and RCS
+- User awareness training, and Carrier-level filtering
+
+* Instant Messaging and Collaboration Tools
+- Restricting who can message the users from outside the tenant, bloacking external file sharing where possible, and enabiling phishing-aware reporting buttons inside the chat client. 
+
+For all above, most important thing is to train users to slow down and verify before they click, reply, or approve any messages.
+
+ 
